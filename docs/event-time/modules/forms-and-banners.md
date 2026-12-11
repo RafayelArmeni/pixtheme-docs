@@ -7,7 +7,7 @@ A HubSpot form in a card, next to contact details.
 | Field | Notes |
 |---|---|
 | Section heading | |
-| Contact details | Icon, title, text and an optional link (for example a `mailto:` link). |
+| Contact details | Icon, title, text and an optional link (for example a `mailto:` link). See [Icons](venue-and-info.md#icons) for your own icons. |
 | Social links | Heading, network and profile URL. |
 | Form card | Heading, text and the HubSpot form. |
 

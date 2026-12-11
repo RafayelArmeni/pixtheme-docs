@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+* New **Icon source** setting on Info Cards, Venue Map travel tips and Contact Form details: choose the built-in icons, the HubSpot icon library (Font Awesome) or upload your own SVG or PNG icon. See [Icons](../modules/venue-and-info.md#icons).
+* Existing pages keep their icons: nothing changes until you pick a new source.
+
 ## 1.0.0
 
 First release.
