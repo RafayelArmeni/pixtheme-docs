@@ -228,6 +228,11 @@
       "type": "BOOLEAN"
     },
     {
+      "name": "hidden",
+      "label": "Hide from website",
+      "type": "BOOLEAN"
+    },
+    {
       "name": "agent",
       "label": "Agent (page path)",
       "type": "TEXT"
@@ -283,6 +288,7 @@
         "badge": "Open house Sat 11–2",
         "open_house": "Saturday Nov 7, 11 am to 2 pm",
         "featured": 1,
+        "hidden": 0,
         "agent": "daniel-reyes",
         "photo_2": {
           "type": "image",
@@ -365,6 +371,7 @@
         "badge": "New",
         "open_house": "",
         "featured": 1,
+        "hidden": 0,
         "agent": "sofia-marchetti",
         "photo_2": {
           "type": "image",
@@ -447,6 +454,7 @@
         "badge": "",
         "open_house": "",
         "featured": 1,
+        "hidden": 0,
         "agent": "emma-collins",
         "photo_2": {
           "type": "image",
@@ -529,6 +537,7 @@
         "badge": "",
         "open_house": "",
         "featured": 1,
+        "hidden": 0,
         "agent": "robert-hayes",
         "photo_2": {
           "type": "image",
@@ -611,6 +620,7 @@
         "badge": "",
         "open_house": "Sunday Nov 8, 1 pm to 4 pm",
         "featured": 1,
+        "hidden": 0,
         "agent": "sofia-marchetti",
         "photo_2": {
           "type": "image",
@@ -693,6 +703,7 @@
         "badge": "New",
         "open_house": "",
         "featured": 1,
+        "hidden": 0,
         "agent": "emma-collins",
         "photo_2": {
           "type": "image",
@@ -775,6 +786,7 @@
         "badge": "",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "robert-hayes",
         "photo_2": {
           "type": "image",
@@ -857,6 +869,7 @@
         "badge": "",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "sofia-marchetti",
         "photo_2": {
           "type": "image",
@@ -939,6 +952,7 @@
         "badge": "",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "daniel-reyes",
         "photo_2": {
           "type": "image",
@@ -1021,6 +1035,7 @@
         "badge": "Luxury",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "robert-hayes",
         "photo_2": {
           "type": "image",
@@ -1103,6 +1118,7 @@
         "badge": "",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "emma-collins",
         "photo_2": {
           "type": "image",
@@ -1185,6 +1201,7 @@
         "badge": "Price reduced",
         "open_house": "",
         "featured": 0,
+        "hidden": 0,
         "agent": "daniel-reyes",
         "photo_2": {
           "type": "image",

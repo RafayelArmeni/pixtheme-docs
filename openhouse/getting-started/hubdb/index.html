@@ -1529,6 +1529,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#hiding-a-property" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hiding a property
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#adding-and-editing-properties" class="md-nav__link">
     <span class="md-ellipsis">
       Adding and editing properties
@@ -3027,6 +3036,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#hiding-a-property" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hiding a property
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#adding-and-editing-properties" class="md-nav__link">
     <span class="md-ellipsis">
       Adding and editing properties
@@ -3224,6 +3242,11 @@
 <td>Featured homes show first and in "Featured properties" sections</td>
 </tr>
 <tr>
+<td><code>hidden</code></td>
+<td>Boolean</td>
+<td>Optional. Tick it to take a home off the website without deleting it (see below)</td>
+</tr>
+<tr>
 <td><code>agent</code></td>
 <td>Text</td>
 <td>The <strong>page path</strong> of the agent in your Agents table, for example <code>daniel-reyes</code></td>
@@ -3329,6 +3352,14 @@
 <li>Images show thumbnails.</li>
 </ul>
 <p>If a column came in empty, fill it in directly in the table. Then click <strong>Publish</strong>.</p>
+<h2 id="hiding-a-property">Hiding a property<a class="headerlink" href="#hiding-a-property" title="Permanent link">&para;</a></h2>
+<p>To take a home off the website but keep it in the table for later, use a <code>hidden</code> column:</p>
+<ol>
+<li>If your table doesn't have it yet, add a column of type <strong>Boolean</strong> with the name <code>hidden</code> (label "Hide from website").</li>
+<li>Tick <strong>hidden</strong> on the home and click <strong>Publish</strong>.</li>
+</ol>
+<p>The home disappears from the listings page, featured homes, similar homes, agent and area listings, and the area counts. Its details stay in the table. To bring it back, untick the box and publish again.</p>
+<p>If someone opens the home's address directly, they see a short "no longer available" notice with a button back to your listings, and search engines are told not to index the page. You can change the notice text in the <strong>Property Details</strong> module under <strong>Hidden property notice</strong>.</p>
 <h2 id="adding-and-editing-properties">Adding and editing properties<a class="headerlink" href="#adding-and-editing-properties" title="Permanent link">&para;</a></h2>
 <p>Edit the Properties table like a spreadsheet: click <strong>Add row</strong>, fill in the cells, then <strong>Publish</strong>. New rows appear on your listings page and get their own page automatically. The row's <strong>Page path</strong> is added to your listings page's address, for example <code>/listings/classic-porch-home-noe-valley</code>. Use lowercase words and dashes.</p>
 <div class="admonition tip">
