@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+* New optional `hidden` column in the Properties table: tick it to take a home off the website without deleting it. See [Hiding a property](../getting-started/hubdb.md#hiding-a-property).
+* Property Details: new **Hidden property notice** fields for the message shown on a hidden home's page.
+* The Properties CSV and JSON templates include the new column.
+
 ## 1.0.0
 
 First release.

@@ -64,6 +64,7 @@ Repeat these steps for each table. Start with **Properties**.
 | `badge` | Text | Extra badge, for example `New` or `Open house Sat 11–2` |
 | `open_house` | Text | Open house date and time, shown in a box on the property page |
 | `featured` | Boolean | Featured homes show first and in "Featured properties" sections |
+| `hidden` | Boolean | Optional. Tick it to take a home off the website without deleting it (see below) |
 | `agent` | Text | The **page path** of the agent in your Agents table, for example `daniel-reyes` |
 
 ### Agents columns
@@ -102,6 +103,17 @@ Open the table and check:
 * Images show thumbnails.
 
 If a column came in empty, fill it in directly in the table. Then click **Publish**.
+
+## Hiding a property
+
+To take a home off the website but keep it in the table for later, use a `hidden` column:
+
+1. If your table doesn't have it yet, add a column of type **Boolean** with the name `hidden` (label "Hide from website").
+2. Tick **hidden** on the home and click **Publish**.
+
+The home disappears from the listings page, featured homes, similar homes, agent and area listings, and the area counts. Its details stay in the table. To bring it back, untick the box and publish again.
+
+If someone opens the home's address directly, they see a short "no longer available" notice with a button back to your listings, and search engines are told not to index the page. You can change the notice text in the **Property Details** module under **Hidden property notice**.
 
 ## Adding and editing properties
 
