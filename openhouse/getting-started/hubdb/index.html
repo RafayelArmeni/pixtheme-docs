@@ -1511,6 +1511,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#linking-homes-to-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Linking homes to areas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#map-pins" class="md-nav__link">
     <span class="md-ellipsis">
       Map pins
@@ -3018,6 +3027,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#linking-homes-to-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Linking homes to areas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#map-pins" class="md-nav__link">
     <span class="md-ellipsis">
       Map pins
@@ -3184,7 +3202,7 @@
 <tr>
 <td><code>neighborhood</code></td>
 <td>Text</td>
-<td>Must match the <strong>name</strong> of a row in your Neighborhoods table, for example <code>Noe Valley</code></td>
+<td>The area the home is in: the <strong>name</strong> of a row in your Neighborhoods table, for example <code>Noe Valley</code> (see <a href="#linking-homes-to-areas">Linking homes to areas</a>)</td>
 </tr>
 <tr>
 <td><code>location</code></td>
@@ -3340,8 +3358,25 @@
 <td>Number</td>
 <td>Lower numbers show first</td>
 </tr>
+<tr>
+<td><code>photo_2</code> … <code>photo_4</code></td>
+<td>Image</td>
+<td>Optional extra photos, shown under the map on the area guide. Click to enlarge</td>
+</tr>
 </tbody>
 </table>
+<h2 id="linking-homes-to-areas">Linking homes to areas<a class="headerlink" href="#linking-homes-to-areas" title="Permanent link">&para;</a></h2>
+<p>A home shows in an area's <strong>Homes in this area</strong> list, and counts toward the area's number of homes, when its <code>neighborhood</code> matches one of these:</p>
+<ul>
+<li>the area's full name, for example <code>Kelham Island (S3)</code></li>
+<li>the name without the part in brackets: <code>Kelham Island</code></li>
+<li>the area's page path: <code>kelham-island</code></li>
+</ul>
+<p>Capital letters and extra spaces don't matter. Homes with an empty <code>neighborhood</code> don't show in any area.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>In the page editor, the <strong>Homes in this area</strong> list is empty, because the editor doesn't show a specific area. The homes appear on the live area pages.</p>
+</div>
 <h2 id="map-pins">Map pins<a class="headerlink" href="#map-pins" title="Permanent link">&para;</a></h2>
 <p>The <code>location</code> column isn't in the CSV files. After the import, add a column named <code>location</code> of type <strong>Location</strong>, click a cell and search for the address. The map shows on the property page and area guide once a location is set.</p>
 <h2 id="after-the-import">After the import<a class="headerlink" href="#after-the-import" title="Permanent link">&para;</a></h2>

@@ -35,6 +35,21 @@
       "name": "sort_order",
       "label": "Sort order",
       "type": "NUMBER"
+    },
+    {
+      "name": "photo_2",
+      "label": "Photo 2",
+      "type": "IMAGE"
+    },
+    {
+      "name": "photo_3",
+      "label": "Photo 3",
+      "type": "IMAGE"
+    },
+    {
+      "name": "photo_4",
+      "label": "Photo 4",
+      "type": "IMAGE"
     }
   ],
   "rows": [
@@ -56,7 +71,25 @@
           "long": -122.4895
         },
         "highlights": "Ocean views, Beach nearby, Quiet and private",
-        "sort_order": 1
+        "sort_order": 1,
+        "photo_2": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/lux-villa-white.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_3": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-modern-pool.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_4": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-glass-pool.jpg",
+          "width": 1200,
+          "height": 850
+        }
       }
     },
     {
@@ -77,7 +110,25 @@
           "long": -122.4337
         },
         "highlights": "Good schools, Local shops, Sunny weather",
-        "sort_order": 2
+        "sort_order": 2,
+        "photo_2": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-porch-white.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_3": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-cottage-dusk.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_4": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/lifestyle-kitchen-couple.jpg",
+          "width": 1200,
+          "height": 1400
+        }
       }
     },
     {
@@ -98,7 +149,25 @@
           "long": -122.4382
         },
         "highlights": "Bay views, Parks, Historic homes",
-        "sort_order": 3
+        "sort_order": 3,
+        "photo_2": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-grey-family.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_3": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/lux-modern-wood.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_4": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/home-brick-suburban.jpg",
+          "width": 1200,
+          "height": 850
+        }
       }
     },
     {
@@ -119,7 +188,25 @@
           "long": -122.4074
         },
         "highlights": "Transit hub, Shopping, Nightlife",
-        "sort_order": 4
+        "sort_order": 4,
+        "photo_2": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/comm-towers.jpg",
+          "width": 2000,
+          "height": 1250
+        },
+        "photo_3": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/apt-city-flat.jpg",
+          "width": 1200,
+          "height": 850
+        },
+        "photo_4": {
+          "type": "image",
+          "url": "https://3428146.fs1.hubspotusercontent-na1.net/hubfs/3428146/openhouse-demo/photos/comm-cafe-space.jpg",
+          "width": 1200,
+          "height": 850
+        }
       }
     }
   ]
