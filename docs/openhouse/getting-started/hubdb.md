@@ -52,7 +52,7 @@ Repeat these steps for each table. Start with **Properties**.
 | `area` | Number | Floor area |
 | `area_unit` | Text | Optional. Overrides the area unit from theme settings for this home |
 | `address`, `city` | Text | Shown under the title and searched by the location filter |
-| `neighborhood` | Text | Must match the **name** of a row in your Neighborhoods table, for example `Noe Valley` |
+| `neighborhood` | Text | The area the home is in: the **name** of a row in your Neighborhoods table, for example `Noe Valley` (see [Linking homes to areas](#linking-homes-to-areas)) |
 | `location` | Location | Map pin on the property page (see below) |
 | `summary` | Text | One or two sentences for cards and search engines |
 | `description` | Rich text | The full description on the property page |
@@ -89,6 +89,20 @@ Repeat these steps for each table. Start with **Properties**.
 | `location` | Location | Map on the area guide |
 | `highlights` | Text | Separate highlights with commas |
 | `sort_order` | Number | Lower numbers show first |
+| `photo_2` … `photo_4` | Image | Optional extra photos, shown under the map on the area guide. Click to enlarge |
+
+## Linking homes to areas
+
+A home shows in an area's **Homes in this area** list, and counts toward the area's number of homes, when its `neighborhood` matches one of these:
+
+* the area's full name, for example `Kelham Island (S3)`
+* the name without the part in brackets: `Kelham Island`
+* the area's page path: `kelham-island`
+
+Capital letters and extra spaces don't matter. Homes with an empty `neighborhood` don't show in any area.
+
+!!! note
+    In the page editor, the **Homes in this area** list is empty, because the editor doesn't show a specific area. The homes appear on the live area pages.
 
 ## Map pins
 

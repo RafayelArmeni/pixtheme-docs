@@ -37,7 +37,7 @@ These modules can also read your tables. Open each one and choose the table:
 | Module | Setting |
 |---|---|
 | **Agent Cards** | **Source**: *My agents table (HubDB)*, then the table and **Agent profile pages** |
-| **Neighborhood Tiles** | **Source**: *My neighborhoods table (HubDB)*, the table, **Neighborhood guide pages**, and optionally the **Properties table for the counts** |
+| **Neighborhood Tiles** | **Source**: *My neighborhoods table (HubDB)*, the table, **Neighborhood guide pages**, and optionally the **Properties table for the counts**. Turn on **Search box** to let visitors filter the areas |
 | **Home Hero** search bar | **Listings page**: your listings page address |
 
 The home pages show homes with the **Property Cards** module, where you type each home in. To show your HubDB homes instead, replace it with the **Property Listings** module, set **What to show** to *Featured properties only*, and choose your table and property pages. Tick **featured** on the homes you want there.

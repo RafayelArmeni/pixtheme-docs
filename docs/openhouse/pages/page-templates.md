@@ -9,7 +9,7 @@
 | **Home – new development** | Project hero, image and text, amenities, photo gallery, unit types, availability table, register-interest form, FAQ |
 | **Property listings and property pages** | Listings with search, filters and sorting; property pages with gallery, key facts, features, floor plan, video, map, agent, inquiry form, mortgage calculator and similar homes |
 | **Agents and agent profiles** | Team grid; profile pages with bio, contact buttons and the agent's listings; client reviews and call to action |
-| **Neighborhoods and neighborhood guides** | Area tiles; guides with description, highlights, map and homes in the area; call to action |
+| **Neighborhoods and neighborhood guides** | Area tiles with a search box; guides with description, highlights, map, extra photos and homes in the area; call to action |
 | **Sell your home** | Valuation form, how selling works, image and text, client reviews, FAQ, call to action |
 | **About** | Page intro, image and text, services, team, client reviews, call to action |
 | **Contact** | Page intro, contact form with office details and map, FAQ |

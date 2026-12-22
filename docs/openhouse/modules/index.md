@@ -19,8 +19,8 @@ Every module has a **Content** tab and a **Style** tab ([Section style and the S
 |---|---|
 | **Agent Cards** | Team grid from HubDB or typed in |
 | **Agent Profile** | The agent profile page: portrait, bio, languages, areas and contact buttons |
-| **Neighborhood Tiles** | Area tiles from HubDB or typed in, with optional home counts |
-| **Neighborhood Guide** | The area guide page: description, highlights and map |
+| **Neighborhood Tiles** | Area tiles from HubDB or typed in, with optional home counts and a search box that filters the areas as visitors type |
+| **Neighborhood Guide** | The area guide page: description, highlights, map and extra photos with a lightbox |
 | **Client Reviews** | Star ratings and quotes with an overall rating |
 | **Logo Strip** | Logos of partners, press or tenants |
 
