@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+* Blog posts: new **Banner under posts** setting in **Theme settings › Blog**. Use a different banner on each post (default), one shared banner on all posts, or hide it. See [Blog](../pages/blog.md#blog-post).
+* Fixed: the **Card background** color in the Call to Action Banner now applies to the card.
+
 ## 1.1.0
 
 * New optional `hidden` column in the Properties table: tick it to take a home off the website without deleting it. See [Hiding a property](../getting-started/hubdb.md#hiding-a-property).

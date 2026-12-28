@@ -21,5 +21,9 @@ Openhouse includes a **Blog listing** and a **Blog post** template.
 * Cover image from the post's featured image.
 * Share buttons (Facebook, LinkedIn, X and copy link) that stay in view while reading.
 * Topics, an author box, comments (when turned on for the blog) and three related posts from the same topic.
+* A banner under the post. Choose how it works in **Theme settings › Blog › Banner under posts**:
+    * **Different on each post**: edit the banner inside each post (default).
+    * **Same on all posts**: edit it once in the global content editor and every post updates.
+    * **Hidden**: no banner on any post.
 
 Turn each part on or off in **Theme settings › Blog**.
