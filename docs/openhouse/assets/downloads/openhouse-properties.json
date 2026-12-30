@@ -41,10 +41,17 @@
         },
         {
           "id": "5",
+          "name": "let_agreed",
+          "label": "Let agreed",
+          "type": "option",
+          "order": 4
+        },
+        {
+          "id": "6",
           "name": "coming_soon",
           "label": "Coming soon",
           "type": "option",
-          "order": 4
+          "order": 5
         }
       ]
     },
@@ -826,7 +833,7 @@
       "values": {
         "status": {
           "type": "option",
-          "id": "5",
+          "id": "6",
           "name": "coming_soon"
         },
         "property_type": {

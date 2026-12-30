@@ -10,7 +10,7 @@
 
 ??? question "The Buy/Rent filter or status badges look wrong"
 
-    Check the `status` column is a **Select** column with the options For sale, For rent, Sold, Under offer and Coming soon, and that every row has a status.
+    Check the `status` column is a **Select** column with the options For sale, For rent, Sold, Under offer, Let agreed and Coming soon, and that every row has a status.
 
 ??? question "The map doesn't show"
 

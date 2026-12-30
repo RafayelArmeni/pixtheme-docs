@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.2
+
+* Form Section: new **Form card text colors** in the Style tab, so the form can have dark text on a light card while the rest of the section uses light text on a photo.
+* Form Section: new **Image or video** settings to show an image, or a YouTube or Vimeo video, next to the form, below or above the check list. Off by default.
+* New property status **Let agreed**, with its own label and badge. These homes stay in the Rent results, and the mortgage calculator is hidden on them when **Hide on rental properties** is on. In an existing Properties table, add the option **Let agreed** (internal name `let_agreed`) to the `status` column.
+* Fixed: a status you add yourself now shows its label from HubDB instead of its internal name.
+
 ## 1.1.1
 
 * Blog posts: new **Banner under posts** setting in **Theme settings › Blog**. Use a different banner on each post (default), one shared banner on all posts, or hide it. See [Blog](../pages/blog.md#blog-post).

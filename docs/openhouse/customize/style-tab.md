@@ -24,6 +24,7 @@ For full control, open **Custom styles**:
 | **Spacing** | Space above and below the section, on desktop and on mobile |
 | **Background** | Background color, background image, image overlay color and image position |
 | **Text colors** | Headings, body text, secondary text, small labels, highlighted words and links |
+| **Form card text colors** | Form Section only: headings and field labels, body text, secondary text and links inside the form card. Use dark colors here when the rest of the section has light text on a photo |
 | **Cards** | Card background, card border and card corner radius |
 | **Buttons and accents** | Primary button color, text and hover color, accent color, card hover border |
 

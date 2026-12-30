@@ -14,6 +14,19 @@ Openhouse uses your own **HubSpot forms**, so every inquiry, valuation request a
 
 Create the forms in **Marketing › Forms**, then click the module in the page editor and choose the form. The theme styles every form to match your colors and fonts.
 
+## Fill the space next to a tall form
+
+In the **Form Section**, open **Image or video** under the check list and choose what to show:
+
+* **Image:** landscape works best, about 1200 × 800 px.
+* **Video:** paste a YouTube or Vimeo link.
+
+Use **Position** to place it below or above the check list. Turn on **Hide on mobile** to keep the form closer to the top on phones.
+
+## Use a background photo behind the form
+
+When you add a dark photo to the **Form Section** and set light **Text colors**, the text in the form card turns light too. Open **Styles › Custom styles › Form card text colors** and choose dark colors there, so the form stays readable. See [Style tab](../customize/style-tab.md#custom-styles).
+
 ## Know which property each lead asked about
 
 HubSpot already records the page of every form submission on the contact's timeline. To also save the property on the contact record, so you can use it in lists, workflows and notifications, add a hidden field:

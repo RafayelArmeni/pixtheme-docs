@@ -44,7 +44,7 @@ Repeat these steps for each table. Start with **Properties**.
 
 | Column | Type | What it does |
 |---|---|---|
-| `status` | Select | Options: **For sale**, **For rent**, **Sold**, **Under offer**, **Coming soon**. Drives the badge and the Buy/Rent filter |
+| `status` | Select | Options: **For sale**, **For rent**, **Sold**, **Under offer**, **Let agreed**, **Coming soon**. Drives the badge and the Buy/Rent filter. You can add your own options: the badge shows the option's label, and these homes appear when no Buy/Rent filter is chosen |
 | `property_type` | Select | Options such as **House**, **Apartment**, **Townhouse**, **Land**, **Office**, **Retail**. You can add your own types |
 | `price` | Number | Shown with your currency settings. Leave empty to show "Price on request" |
 | `price_suffix` | Text | For example `/month` for rentals |

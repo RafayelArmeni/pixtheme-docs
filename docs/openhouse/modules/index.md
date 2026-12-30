@@ -42,7 +42,7 @@ Every module has a **Content** tab and a **Style** tab ([Section style and the S
 
 | Module | What it does |
 |---|---|
-| **Form Section** | Text and checklist next to a HubSpot form |
+| **Form Section** | Text, checklist and an optional image or video next to a HubSpot form |
 | **Contact Section** | HubSpot form with office details, opening hours and map |
 
 ## Site
